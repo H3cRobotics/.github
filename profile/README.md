@@ -46,7 +46,7 @@ Robotics · Perception · Navigation · Monitoring
 ## 🎥 Demo
 
 <p align="center">
-  <a href="https://youtu.be/zHiJx1nNf3g?si=jHLnero6obmuTQG3">
+  <a href="https://youtu.be/zHiJx1nNf3g">
     <img src="https://img.youtube.com/vi/zHiJx1nNf3g/0.jpg" alt="H3C Robotics Demo Video" width="70%">
   </a>
 </p>
@@ -55,32 +55,41 @@ Robotics · Perception · Navigation · Monitoring
 
 ## 🏆 Awards
 
-| Year | Competition      | Award |
-| ---- | ---------------- | ----- |
-| 2026 | 교내 창의적 종합설계 경진대회 | 대상    |
+| Year | Competition | Award |
+| :---: | --- | --- |
+| 2026 | 창의적 종합설계 경진대회 (전국) | **우수상 (한국산업기술진흥원장상, KIAT)** |
+| 2026 | 지능형로봇 컨소시엄 창의적 종합설계 경진대회 | **금상** |
+| 2026 | ICROS 학부생 논문 경진대회 | **논문상** |
+| 2026 | 교내 창의적 종합설계 경진대회 | **대상** |
+
+---
+
+## 📄 Publications
+
+| Year | Paper | Conference |
+| :---: | --- | --- |
+| 2026 | [실내 보안 순찰 로봇을 위한 멀티모달 인지 및 통합 관제 시스템](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12952495) | ICROS 2026 |
+| 2026 | [ROS 2 Nav2 환경에서 DWB와 MPPI 로컬 플래너의 성능 비교](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12952503) | ICROS 2026 |
 
 ---
 
 ## 👥 Team Members
 
-| Name | Role                                                 | Contact                                                       |
-| ---- | ---------------------------------------------------- | ------------------------------------------------------------- |
-| 추성현  | Hardware Design / Electrical / Audio Event Detection | [hyeon020228@gmail.com](mailto:hyeon020228@gmail.com)         |
-| 김예찬  | SLAM / Navigation                                    | [jack4842@gmail.com](mailto:jack4842@gmail.com)               |
-| 황일겸  | GUI Frontend / UI Design                             | [luceinaltis0509@gmail.com](mailto:luceinaltis0509@gmail.com) |
-| 최수현  | Vision / Backend Server                              | [chsuk02@hanyang.ac.kr](mailto:chsuk02@hanyang.ac.kr)         |
+| Name | Role | Contact |
+| --- | --- | --- |
+| 추성현 | Hardware Design / Electrical / Audio Event Detection | [hyeon020228@gmail.com](mailto:hyeon020228@gmail.com) |
+| 김예찬 | SLAM / Navigation | [jack4842@gmail.com](mailto:jack4842@gmail.com) |
+| 황일겸 | GUI Frontend / UI Design | [luceinaltis0509@gmail.com](mailto:luceinaltis0509@gmail.com) |
+| 최수현 | Vision / Backend Server | [chsuk02@hanyang.ac.kr](mailto:chsuk02@hanyang.ac.kr) |
 
 ---
 
-## 📌 Featured Repository
+## 📌 Featured Repositories
 
-| Repository                                                                        | Description                                                               |
-| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| [capston_h3c_integration](https://github.com/H3cRobotics/capston_h3c_integration) | ROS 2 기반 로봇 통합 레포지토리. 로봇 통신, Robot GUI, Vision, Audio 인지 기능 통합            |
-| [capston_patrol_server](https://github.com/H3cRobotics/capston_patrol_server)     | 관제 서버 레포지토리. Backend Server, 이벤트 DB, API, Flutter Web GUI, 실시간 모니터링 기능 제공 |
-
----
-
+| Repository | Description |
+| --- | --- |
+| [capston_h3c_integration](https://github.com/H3cRobotics/capston_h3c_integration) | ROS 2 기반 로봇 통합 레포지토리. 로봇 통신, Robot GUI, Vision, Audio 인지 기능 통합 |
+| [capston_patrol_server](https://github.com/H3cRobotics/capston_patrol_server) | 관제 서버 레포지토리. Backend Server, 이벤트 DB, API, Flutter Web GUI, 실시간 모니터링 기능 제공 |
 
 ---
 
